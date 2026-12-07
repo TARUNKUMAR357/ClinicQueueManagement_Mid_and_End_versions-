@@ -1,0 +1,30 @@
+CLINIC QUEUE AND TOKEN MANAGEMENT SYSTEM
+=========================================
+==============================================
+  CLINIC REPORT
+==============================================
+Total patients registered:      4
+Patients waiting:               3
+Currently in consultation:      0
+Consultations completed:        1
+Doctor status:                  Available
+================================================
+==============================================
+  WAITING QUEUE
+==============================================
+Token: 1 | Patient ID: 101 | Name: Pottabathini Sai Santhosh | Age: 18 | Priority: No | Status: Waiting
+Token: 3 | Patient ID: 103 | Name: Kolluru Lakshmi Tarun Kumar | Age: 18 | Priority: No | Status: Waiting
+Token: 4 | Patient ID: 104 | Name: Golla Abhiram Yadav | Age: 18 | Priority: No | Status: Waiting
+==============================================
+
+====== COMPLETED CONSULTATIONS ======
+Token: 2 | Patient ID: 102 | Name: Gampa Mourya Venkata Aditya | Age: 28 | Priority: Yes | Status: Completed
+=====================================
+
+========== CLINIC PEOPLE DIRECTORY ==========
+Doctor ID: 1 | Name: Clinic Doctor | Availability: Available
+Patient ID: 101 | Name: Pottabathini Sai Santhosh | Age: 18 | Priority: No
+Patient ID: 102 | Name: Gampa Mourya Venkata Aditya | Age: 28 | Priority: Yes
+Patient ID: 103 | Name: Kolluru Lakshmi Tarun Kumar | Age: 18 | Priority: No
+Patient ID: 104 | Name: Golla Abhiram Yadav | Age: 18 | Priority: No
+================================================
