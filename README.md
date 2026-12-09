@@ -47,10 +47,3 @@ When Qt 6 Widgets is found, the build creates `clinic_gui.exe`. The GUI uses the
 - Combined LaTeX report compiled twice with pdfLaTeX and rendered for visual inspection.
 - Qt 6 Widgets was not installed in the available build environment and external package access was unavailable. Therefore the Qt GUI source is included, but its compile and runtime launch must be verified after Qt is installed on the Windows machine.
 
-## Screenshot checklist
-
-Follow `Documentation/GUI_SCREENSHOT_CHECKLIST.md` to capture the nine end-semester GUI output states. The existing mid-semester screenshots are already included in the combined report. The end-semester GUI screenshot spaces are intentionally left as placeholders until genuine screenshots are supplied.
-
-## Scope note
-
-Priority is manually selected for demonstration and is not a medical triage mechanism. Patient records remain in memory during a run; report export creates a text snapshot and does not reload data at the next launch. This is an academic demonstration, not a production healthcare application.
